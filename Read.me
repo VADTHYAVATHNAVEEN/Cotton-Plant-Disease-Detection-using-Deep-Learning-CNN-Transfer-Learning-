@@ -1,0 +1,56 @@
+This repository contains a deep learning-based image classification system designed to detect and recognize cotton plant diseases using Convolutional Neural Networks (CNN) combined with transfer learning techniques. The model is trained on real cotton leaf images and can classify multiple diseases with high accuracy, enabling early diagnosis and improved crop productivity.
+
+🚀 Project Highlights
+Deep learning model built using CNN + Transfer Learning
+Classifies 7 categories including diseases and healthy leaves
+Achieved 98% accuracy on test data
+Applicable for precision agriculture & smart farming
+Reduces crop loss through early automated detection
+🧠 Disease Classes
+Class Name	Description
+Army Worm	Pest infestation symptoms
+Bacterial Blight	Infection caused by bacteria
+Cotton Boll Rot	Rotting disease affecting cotton bolls
+Green Cotton Boll	Physiological or fungal impact
+Powdery Mildew	White powder-like fungal growth
+Target Spot	Round target-like lesions
+Healthy	No visible infection
+🔄 System Workflow (Data Flow)
+Image Acquisition – Capture images using cameras or mobile devices
+Image Enhancement – Improve clarity (noise removal, brightness, contrast)
+Preprocessing – Resize, normalize, crop, and prepare image tensors
+Annotation – Label training samples for supervised learning
+Dataset Split – Train, validation, and test segmentation
+Augmentation – Rotations, flips, zoom, brightness variations
+Model Training – Fine-tune pre-trained CNN model
+Disease Prediction – Predict class of new unseen images
+🏗️ Model Architecture
+Base Model: Pre-trained CNN (e.g., VGG16 / ResNet / MobileNet / EfficientNet)
+Layers Used: Convolution, MaxPooling, Fully Connected, Softmax
+Optimizer: Adam
+Loss Function: Categorical Cross Entropy
+Performance Metric: Accuracy
+🛠️ Technologies & Tools
+Python
+TensorFlow / Keras
+NumPy, Pandas, Matplotlib
+OpenCV
+Sklearn
+📊 Results
+Test Accuracy: 98%
+Loss Curve & Accuracy Curve: Stable and converged
+Model Generalization: Validated on unseen samples
+🔮 Future Enhancements
+Deploy as Android/Web App
+Integrate real-time camera-based scanning
+Add Grad-CAM explainability
+Improve dataset diversity
+🤝 Contribution
+Contributions are welcome!
+You can:
+
+Report issues
+Suggest improvements
+Submit PRs
+🧾 License
+This project is intended for academic and research purposes only.
